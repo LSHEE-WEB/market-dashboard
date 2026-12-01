@@ -2332,19 +2332,19 @@
     },
     {
      "date": "2026-11-26",
-     "value": 1343.9
+     "value": 1342.97
     },
     {
      "date": "2026-11-27",
-     "value": 1342.7
+     "value": 1343.53
     },
     {
      "date": "2026-11-30",
-     "value": 1341.1
+     "value": 1331.47
     },
     {
      "date": "2026-12-01",
-     "value": 1333.7
+     "value": 1326.89
     },
     {
      "date": "2026-12-02",
@@ -2357,13 +2357,13 @@
    "source": "서울외국환중개 매매기준율",
    "link": "http://www.smbs.biz/ExRate/TodayExRate.jsp",
    "status": "ok",
-   "source_used": "서울외국환중개",
+   "source_used": "Yahoo Finance",
    "change": {
     "prev_date": "2026-12-01",
-    "prev": 1333.7,
+    "prev": 1326.89,
     "date": "2026-12-02",
     "value": 1324.7,
-    "pct": -0.67
+    "pct": -0.17
    },
    "note": "서울외국환중개 접속 실패 → Yahoo Finance 대체"
   },
@@ -4379,7 +4379,7 @@
     },
     {
      "date": "2026-12-01",
-     "value": 199.92
+     "value": 199.191
     },
     {
      "date": "2026-12-02",
@@ -4392,13 +4392,13 @@
    "source": "서울외국환중개 매매기준율",
    "link": "http://www.smbs.biz/ExRate/TodayExRate.jsp",
    "status": "ok",
-   "source_used": "서울외국환중개",
+   "source_used": "Yahoo Finance",
    "change": {
     "prev_date": "2026-12-01",
-    "prev": 199.92,
+    "prev": 199.191,
     "date": "2026-12-02",
     "value": 199.28,
-    "pct": -0.32
+    "pct": 0.04
    },
    "note": "서울외국환중개 접속 실패 → Yahoo Finance 대체"
   },
@@ -6734,19 +6734,19 @@
     },
     {
      "date": "2026-11-26",
-     "value": 844.37
+     "value": 843.5
     },
     {
      "date": "2026-11-27",
-     "value": 842.95
+     "value": 844.28
     },
     {
      "date": "2026-11-30",
-     "value": 840.92
+     "value": 834.46
     },
     {
      "date": "2026-12-01",
-     "value": 835.39
+     "value": 823.2
     }
    ],
    "name": "원/100엔",
@@ -6755,13 +6755,13 @@
    "source": "서울외국환중개 매매기준율",
    "link": "http://www.smbs.biz/ExRate/TodayExRate.jsp",
    "status": "ok",
-   "source_used": "서울외국환중개",
+   "source_used": "Yahoo Finance",
    "change": {
     "prev_date": "2026-11-30",
-    "prev": 840.92,
+    "prev": 834.46,
     "date": "2026-12-01",
-    "value": 835.39,
-    "pct": -0.66
+    "value": 823.2,
+    "pct": -1.35
    },
    "note": "서울외국환중개 접속 실패 → Yahoo Finance 대체"
   },
@@ -8845,7 +8845,7 @@
     },
     {
      "date": "2026-12-01",
-     "value": 85.94
+     "value": 86.4
     }
    ],
    "name": "WTI 원유",
@@ -8859,8 +8859,8 @@
     "prev_date": "2026-11-30",
     "prev": 82.4,
     "date": "2026-12-01",
-    "value": 85.94,
-    "pct": 4.3
+    "value": 86.4,
+    "pct": 4.85
    }
   },
   "brent": {
@@ -10943,7 +10943,7 @@
     },
     {
      "date": "2026-12-01",
-     "value": 91.69
+     "value": 92.08
     }
    ],
    "name": "브렌트유",
@@ -10957,8 +10957,8 @@
     "prev_date": "2026-11-30",
     "prev": 95.66,
     "date": "2026-12-01",
-    "value": 91.69,
-    "pct": -4.15
+    "value": 92.08,
+    "pct": -3.74
    }
   },
   "naphtha": {
@@ -13658,7 +13658,7 @@
   "brent:2026-11-18",
   "wti:2026-12-01"
  ],
- "updated_at": "2026-12-02T02:22:57+09:00",
+ "updated_at": "2026-12-02T04:23:46+09:00",
  "threshold": 5.0,
  "smbs_empty_dates": [
   "2024-12-25",
