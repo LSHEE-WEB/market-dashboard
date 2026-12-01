@@ -2332,19 +2332,23 @@
     },
     {
      "date": "2026-11-26",
-     "value": 1342.97
+     "value": 1343.9
     },
     {
      "date": "2026-11-27",
-     "value": 1343.53
+     "value": 1342.7
     },
     {
      "date": "2026-11-30",
-     "value": 1331.47
+     "value": 1341.1
     },
     {
      "date": "2026-12-01",
-     "value": 1327.08
+     "value": 1333.7
+    },
+    {
+     "date": "2026-12-02",
+     "value": 1324.7
     }
    ],
    "name": "원/달러",
@@ -2353,13 +2357,13 @@
    "source": "서울외국환중개 매매기준율",
    "link": "http://www.smbs.biz/ExRate/TodayExRate.jsp",
    "status": "ok",
-   "source_used": "Yahoo Finance",
+   "source_used": "서울외국환중개",
    "change": {
-    "prev_date": "2026-11-30",
-    "prev": 1331.47,
-    "date": "2026-12-01",
-    "value": 1327.08,
-    "pct": -0.33
+    "prev_date": "2026-12-01",
+    "prev": 1333.7,
+    "date": "2026-12-02",
+    "value": 1324.7,
+    "pct": -0.67
    },
    "note": "서울외국환중개 접속 실패 → Yahoo Finance 대체"
   },
@@ -4375,7 +4379,11 @@
     },
     {
      "date": "2026-12-01",
-     "value": 199.054
+     "value": 199.92
+    },
+    {
+     "date": "2026-12-02",
+     "value": 199.28
     }
    ],
    "name": "원/위안",
@@ -4384,13 +4392,13 @@
    "source": "서울외국환중개 매매기준율",
    "link": "http://www.smbs.biz/ExRate/TodayExRate.jsp",
    "status": "ok",
-   "source_used": "Yahoo Finance",
+   "source_used": "서울외국환중개",
    "change": {
-    "prev_date": "2026-11-30",
-    "prev": 201.24,
-    "date": "2026-12-01",
-    "value": 199.054,
-    "pct": -1.09
+    "prev_date": "2026-12-01",
+    "prev": 199.92,
+    "date": "2026-12-02",
+    "value": 199.28,
+    "pct": -0.32
    },
    "note": "서울외국환중개 접속 실패 → Yahoo Finance 대체"
   },
@@ -6726,19 +6734,19 @@
     },
     {
      "date": "2026-11-26",
-     "value": 843.5
+     "value": 844.37
     },
     {
      "date": "2026-11-27",
-     "value": 844.28
+     "value": 842.95
     },
     {
      "date": "2026-11-30",
-     "value": 834.46
+     "value": 840.92
     },
     {
      "date": "2026-12-01",
-     "value": 827.8
+     "value": 835.39
     }
    ],
    "name": "원/100엔",
@@ -6747,13 +6755,13 @@
    "source": "서울외국환중개 매매기준율",
    "link": "http://www.smbs.biz/ExRate/TodayExRate.jsp",
    "status": "ok",
-   "source_used": "Yahoo Finance",
+   "source_used": "서울외국환중개",
    "change": {
     "prev_date": "2026-11-30",
-    "prev": 834.46,
+    "prev": 840.92,
     "date": "2026-12-01",
-    "value": 827.8,
-    "pct": -0.8
+    "value": 835.39,
+    "pct": -0.66
    },
    "note": "서울외국환중개 접속 실패 → Yahoo Finance 대체"
   },
@@ -8837,7 +8845,7 @@
     },
     {
      "date": "2026-12-01",
-     "value": 83.78
+     "value": 86.55
     }
    ],
    "name": "WTI 원유",
@@ -8851,8 +8859,8 @@
     "prev_date": "2026-11-30",
     "prev": 82.4,
     "date": "2026-12-01",
-    "value": 83.78,
-    "pct": 1.67
+    "value": 86.55,
+    "pct": 5.04
    }
   },
   "brent": {
@@ -10935,7 +10943,7 @@
     },
     {
      "date": "2026-12-01",
-     "value": 89.72
+     "value": 92.07
     }
    ],
    "name": "브렌트유",
@@ -10949,8 +10957,8 @@
     "prev_date": "2026-11-30",
     "prev": 95.66,
     "date": "2026-12-01",
-    "value": 89.72,
-    "pct": -6.21
+    "value": 92.07,
+    "pct": -3.75
    }
   },
   "naphtha": {
@@ -13633,35 +13641,36 @@
  },
  "alerts": [
   {
-   "id": "brent:2026-12-01",
-   "key": "brent",
-   "name": "브렌트유",
+   "id": "wti:2026-12-01",
+   "key": "wti",
+   "name": "WTI 원유",
    "unit": "USD/bbl",
    "prev_date": "2026-11-30",
-   "prev": 95.66,
+   "prev": 82.4,
    "date": "2026-12-01",
-   "value": 89.72,
-   "pct": -6.21
+   "value": 86.55,
+   "pct": 5.04
   }
  ],
  "sent_alerts": [
-  "naphtha:2026-11-09",
-  "wti:2026-11-18",
-  "naphtha:2026-11-12",
-  "wti:2026-11-09",
   "naphtha:2026-11-10",
-  "naphtha:2026-11-11",
-  "naphtha:2026-11-18",
   "brent:2026-11-29",
-  "brent:2026-11-09",
-  "naphtha:2026-11-13",
   "naphtha:2026-11-20",
-  "naphtha:2026-11-19",
-  "brent:2026-11-18",
+  "wti:2026-11-18",
+  "brent:2026-12-01",
   "naphtha:2026-11-16",
-  "brent:2026-12-01"
+  "naphtha:2026-11-09",
+  "naphtha:2026-11-12",
+  "naphtha:2026-11-13",
+  "naphtha:2026-11-18",
+  "naphtha:2026-11-19",
+  "brent:2026-11-09",
+  "naphtha:2026-11-11",
+  "wti:2026-11-09",
+  "brent:2026-11-18",
+  "wti:2026-12-01"
  ],
- "updated_at": "2026-12-01T21:50:11+09:00",
+ "updated_at": "2026-12-02T00:14:00+09:00",
  "threshold": 5.0,
  "smbs_empty_dates": [
   "2024-12-25",
