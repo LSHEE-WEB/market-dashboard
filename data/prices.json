@@ -9113,7 +9113,11 @@
     },
     {
      "date": "2026-12-23",
-     "value": 81.19
+     "value": 81.29
+    },
+    {
+     "date": "2026-12-24",
+     "value": 80.76
     }
    ],
    "name": "WTI 원유",
@@ -9124,11 +9128,11 @@
    "status": "ok",
    "source_used": "Yahoo Finance",
    "change": {
-    "prev_date": "2026-12-22",
-    "prev": 84.34,
-    "date": "2026-12-23",
-    "value": 81.19,
-    "pct": -3.73
+    "prev_date": "2026-12-23",
+    "prev": 81.29,
+    "date": "2026-12-24",
+    "value": 80.76,
+    "pct": -0.65
    }
   },
   "brent": {
@@ -11283,7 +11287,11 @@
     },
     {
      "date": "2026-12-23",
-     "value": 88.3
+     "value": 90.65
+    },
+    {
+     "date": "2026-12-24",
+     "value": 87.74
     }
    ],
    "name": "브렌트유",
@@ -11294,11 +11302,11 @@
    "status": "ok",
    "source_used": "Yahoo Finance",
    "change": {
-    "prev_date": "2026-12-22",
-    "prev": 93.9,
-    "date": "2026-12-23",
-    "value": 88.3,
-    "pct": -5.96
+    "prev_date": "2026-12-23",
+    "prev": 90.65,
+    "date": "2026-12-24",
+    "value": 87.74,
+    "pct": -3.21
    }
   },
   "naphtha": {
@@ -14139,19 +14147,7 @@
    }
   }
  },
- "alerts": [
-  {
-   "id": "brent:2026-12-23",
-   "key": "brent",
-   "name": "브렌트유",
-   "unit": "USD/bbl",
-   "prev_date": "2026-12-22",
-   "prev": 93.9,
-   "date": "2026-12-23",
-   "value": 88.3,
-   "pct": -5.96
-  }
- ],
+ "alerts": [],
  "sent_alerts": [
   "brent:2026-12-11",
   "brent:2026-12-01",
@@ -14176,7 +14172,7 @@
   "wti:2026-12-11",
   "brent:2026-12-23"
  ],
- "updated_at": "2026-12-24T09:46:13+09:00",
+ "updated_at": "2026-12-24T16:19:36+09:00",
  "threshold": 5.0,
  "smbs_empty_dates": [
   "2024-12-25",
